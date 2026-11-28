@@ -12,7 +12,7 @@
 
 ## Branding and photos
 
-- The official Instagram profile supplied the circular green-and-yellow logo and its original lettering. The site uses darker greens drawn from the room’s seating, with yellow-green accents from the logo. The serif display type echoes the printed menu, paired with a system sans-serif. The restaurant’s exact font family was not verified.
+- The official Instagram profile supplied the circular green-and-yellow logo and its original lettering. The site uses bright yellow-green accents from the logo, emerald text and white glass surfaces. Cormorant Garamond and Manrope are inspired by the [Beauté Fest typography reference](https://beautefest.in/) and are self-hosted under the SIL Open Font License. The restaurant’s exact font family was not verified.
 - The Google Maps listing supplied the dining room, set table and exterior photography. Food cards use photos taken at De Leela and describe the food by menu category, since the precise preparation of each pictured dish could not be verified from its caption.
 - The glass navigation, floating labels and translucent controls are inspired by Apple’s Liquid Glass design. [Apple’s iOS 27 design overview](https://www.apple.com/os/ios/).
 
